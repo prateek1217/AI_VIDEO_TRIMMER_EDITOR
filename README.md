@@ -3,6 +3,14 @@
 
 # Personalised AI Video Editor Trim Engine
 
+
+
+## Segments trimming timeline -> Trim by timestamps or transcript or visuals 
+
+<img width="851" height="418" alt="image" src="https://github.com/user-attachments/assets/6583b5f0-fed0-4fe2-bdde-ca2275830afa" />
+
+
+
 Natural-language video trimming — "talk to a human editor"
 **Deliverable docs:**
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — how prompts are interpreted (+ full agent workflow diagram)
