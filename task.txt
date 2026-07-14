@@ -1,0 +1,110 @@
+# Assignment: Personalized AI Trim Engine
+
+### Objective
+
+Build a **personalized Trim** feature that understands natural language and edits videos based on the user's intent instead of fixed rules.
+
+The goal is to make trimming feel like talking to a human editor.
+
+### Example requests the feature should support
+
+#### Basic edits
+
+- Remove pauses and silences.
+- Remove filler words (um, uh, hmm).
+- Remove retakes and mistakes.
+- Remove dead time between clips.
+- Keep only the final take.
+
+#### Scene-based trimming
+
+- Remove the part where I'm laughing.
+- Remove the intro.
+- Remove the outro.
+- Remove all B-roll.
+- Keep only the interview.
+- Remove the coffee-making shots.
+- Remove everything before I enter the frame.
+- Keep only outdoor scenes.
+- Remove all scenes inside the office.
+- Remove all scenes with my laptop visible.
+
+#### Person & object-based edits
+
+- Remove every shot where Person A appears.
+- Keep only the shots where I'm speaking.
+- Remove scenes with my phone in hand.
+- Keep only shots with the product visible.
+- Remove all shots with the whiteboard.
+
+#### Emotion & action-based edits
+
+- Remove awkward moments.
+- Keep the funniest moments.
+- Remove all laughing.
+- Keep only emotional moments.
+- Remove clips where nobody is speaking.
+- Keep moments where people are clapping.
+- Remove all walking shots.
+- Keep only close-up reactions.
+
+#### Speech & content-based edits
+
+- Remove every time I mention pricing.
+- Keep only product-related discussion.
+- Remove sponsor mentions.
+- Remove repeated sentences.
+- Keep only questions.
+- Keep only answers.
+- Remove off-topic conversations.
+
+#### Cinematic editing
+
+- Create match cuts.
+- Cut on every beat.
+- Trim for fast pacing.
+- Make the edit feel cinematic.
+- Build tension before the reveal.
+- Make it suitable for a YouTube vlog.
+- Make it suitable for Instagram Reels.
+- Make it suitable for TikTok.
+- Create a trailer-style cut.
+- Create a highlight reel.
+
+#### Storytelling
+
+- Keep only the best moments.
+- Build a story with a beginning, middle, and end.
+- Start with the strongest hook.
+- End with the biggest payoff.
+- Remove repetitive scenes.
+- Improve pacing throughout the video.
+
+#### Intelligent understanding
+
+The system should understand requests such as:
+
+- "Make it shorter."
+- "Keep only the important parts."
+- "Make it more engaging."
+- "Remove boring moments."
+- "Make this under 30 seconds."
+- "Create a 60-second version."
+- "Create a 5-minute YouTube edit."
+- "Focus on the product."
+- "Focus on me."
+- "Make this suitable for social media."
+
+### Goal
+
+This should **not** be a collection of hardcoded features. Build a flexible intent-based trimming engine that can generalize to new prompts with minimal engineering effort. If a user asks for something we've never explicitly supported before, the system should still understand the intent and produce the closest possible edit.
+
+Think of this as building the **ChatGPT of video trimming**, not a traditional trim tool.
+
+### Deliverables
+
+- Working prototype
+- Architecture explaining how prompts are interpreted
+- Prompt → edit pipeline
+- Edge cases and failure handling
+- Sample outputs for at least 20 different prompts

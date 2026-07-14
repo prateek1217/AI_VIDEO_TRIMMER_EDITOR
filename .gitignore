@@ -1,0 +1,22 @@
+# Secrets - never commit real keys; use .env.example as the template
+.env
+
+# User media - uploads and rendered outputs are personal content, not code
+uploads/
+outputs/
+
+# Python
+worker-python/.venv/
+__pycache__/
+*.pyc
+
+# Node / frontend build
+frontend/node_modules/
+frontend/dist/
+
+# Go build artifacts
+backend-go/server.exe
+*.exe
+
+# Local tooling state
+.claude/
