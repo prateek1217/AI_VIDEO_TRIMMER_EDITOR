@@ -1,4 +1,4 @@
-# Personalised AI Trim Engine
+# Personalised AI Video Editor Trim Engine
 
 Natural-language video trimming — "talk to a human editor"
 **Deliverable docs:**
