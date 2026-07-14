@@ -1,6 +1,4 @@
-<img width="370" height="457" alt="image" src="https://github.com/user-attachments/assets/13ec4a13-a4b9-4ec7-a714-1d1f8c95e217" />
-
-<img width="767" height="247" alt="image" src="https://github.com/user-attachments/assets/277e0f38-054c-46a0-9601-d4eb12d475e4" />
+<img width="13508" height="8888" alt="agent-pipeline-diagram-4k" src="https://github.com/user-attachments/assets/480ff78e-f64c-45aa-8f34-409683b22dbb" />
 
 
 # Personalised AI Video Editor Trim Engine
