@@ -9,6 +9,8 @@
 
 <img width="851" height="418" alt="image" src="https://github.com/user-attachments/assets/6583b5f0-fed0-4fe2-bdde-ca2275830afa" />
 
+## Working 
+<img width="959" height="478" alt="image" src="https://github.com/user-attachments/assets/7a522226-450e-4cf3-8019-c1abe244cba2" />
 
 
 Natural-language video trimming — "talk to a human editor"
