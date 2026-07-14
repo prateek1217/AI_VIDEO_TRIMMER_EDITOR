@@ -5,7 +5,8 @@
 
 
 
-## Segments trimming timeline -> Trim by timestamps or transcript or visuals 
+## Segments Trimming timeline 
+### Trim by timestamps or transcript or visuals 
 
 <img width="851" height="418" alt="image" src="https://github.com/user-attachments/assets/6583b5f0-fed0-4fe2-bdde-ca2275830afa" />
 
